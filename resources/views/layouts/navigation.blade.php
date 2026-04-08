@@ -15,6 +15,12 @@
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
                     </x-nav-link>
+<<<<<<< HEAD
+=======
+                    <x-nav-link :href="route('pages.landing')" :active="request()->routeIs('pages.landing')">
+                        {{ __('Beranda') }}
+                    </x-nav-link>
+>>>>>>> 23deba2907c6c61ed492ed2c5f7695c52e8efdb4
                 </div>
             </div>
 
